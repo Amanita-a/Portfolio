@@ -69,3 +69,9 @@ function modificationTexteReponse(texteAfficher){
         baseText.textContent = texteAfficher;
 })
 }
+
+
+function cursor()
+{
+  
+}

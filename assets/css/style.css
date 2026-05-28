@@ -12,6 +12,23 @@ body{
     background-color: #040404;
     color: #FDF500;
 }
+
+#menuTexteAfficher {
+  background: #040404;
+  color: #FDF500;
+}
+.cursor{
+  color: #FDF500;
+  animation: blink 1s steps(1) infinite;
+}
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+input{
+  opacity: 0;
+}
+
 .typewriter {
   visibility: hidden; /* ou opacity: 0 si tu préfères */
 }

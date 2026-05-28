@@ -29,6 +29,10 @@ document.addEventListener("DOMContentLoaded",() => {
 },  1000); 
 });
 
+window.addEventListener("load", () => {
+  inputMenu.value = ""; // réinitialise la valeur
+});
+
 // affichage des divs via l'input du menu
 const inputMenu = document.getElementById("inputMainMenu");
 let divAfficher = null;
@@ -36,6 +40,21 @@ const sectionMainMenu = document.getElementById("mainMenu");
 const divCV = document.getElementById("aboutPage");
 const divProject = document.getElementById("projectPage");
 const divHelp = document.getElementById("contactPage");
+const affichageInputMenu = document.getElementById("menuTexteAfficher");
+
+
+
+inputMenu.addEventListener("input", () => {
+  affichageInputMenu.innerHTML = inputMenu.value + `<span class="cursor">█</span>`;
+});
+inputMenu.addEventListener("keydown", (e)=> {
+  if (e.key === 'Enter') {
+    affichageInputMenu.innerHTML = `<span class="cursor">█</span>`;
+  }
+})
+
+
+
 
 
 document.addEventListener("click", () => {
@@ -45,8 +64,11 @@ document.addEventListener("click", () => {
 });
 
 
-inputMenu.addEventListener("change", () => {
 
+    
+
+inputMenu.addEventListener("keydown", (e) => {
+  if (e.key === "Enter") {
   const commande = inputMenu.value.toLowerCase().trim();
 
   switch (commande) {
@@ -71,6 +93,7 @@ inputMenu.addEventListener("change", () => {
   }
 
   inputMenu.value = "";
+}
 });
 
 //Commande exit depuis les différentes divs
@@ -95,3 +118,16 @@ document.querySelectorAll(".inputDiv").forEach(input => {
     }
   });
 });
+
+const affichageInputDiv = document.querySelectorAll(".divInputTexte");
+inputSecondaire.forEach(input => {
+  input.addEventListener("input", () => {
+    affichageInputDiv.forEach(affichage => {
+      input.addEventListener("keydown", (e)=> {
+        affichage.innerHTML = input.value + `<span class="cursor">█</span>`;
+      });
+        affichage.innerHTML = input.value + `<span class="cursor">█</span>`;
+    });
+  });
+});
+;
