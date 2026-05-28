@@ -48,17 +48,24 @@ function typeWriter(element, speed = 60) {
 
 
 function afficherDiv(nomAffichage, index) {
-  divCV.style.display = "none";
-  divProject.style.display = "none";
-  divHelp.style.display = "none";
-  sectionMainMenu.style.display = "none";
-  setTimeout(() => {
-    nomAffichage.style.display = "flex";
-    if (nomAffichage === sectionMainMenu){
-        inputMenu.focus();
-    }else{
-        inputSecondaire[index].focus();
-    }
+    modificationTexteReponse("Please enter a command")
+    divCV.style.display = "none";
+    divProject.style.display = "none";
+    divHelp.style.display = "none";
+    sectionMainMenu.style.display = "none";
+    setTimeout(() => {
+        nomAffichage.style.display = "flex";
+        if (nomAffichage === sectionMainMenu){
+            inputMenu.focus();
+        }else{
+            inputSecondaire[index].focus();
+        }
 
 },  500);
+}
+
+function modificationTexteReponse(texteAfficher){
+    document.querySelectorAll(".texteReponse").forEach(baseText => {
+        baseText.textContent = texteAfficher;
+})
 }

@@ -44,6 +44,7 @@ document.addEventListener("click", () => {
   }
 });
 
+
 inputMenu.addEventListener("change", () => {
 
   const commande = inputMenu.value.toLowerCase().trim();
@@ -66,7 +67,7 @@ inputMenu.addEventListener("change", () => {
       break;
 
     default:
-      console.log("Commande inconnue");
+      modificationTexteReponse("Unkown command");
   }
 
   inputMenu.value = "";
@@ -75,12 +76,19 @@ inputMenu.addEventListener("change", () => {
 //Commande exit depuis les différentes divs
 const inputSecondaire = document.querySelectorAll(".inputDiv");
 document.querySelectorAll(".inputDiv").forEach(input => {
+  document.addEventListener("click", () => {
+  if (input.offsetParent !== null) {
+    input.focus();
+  }
+});
   input.addEventListener("keydown", (e) => {
     if (e.key === "Enter") {
       const commande = input.value.toLowerCase().trim();
 
       if (commande === "exit") {
         afficherDiv(sectionMainMenu, null);
+      }else{
+        modificationTexteReponse("Unknown command");
       }
 
       input.value = "";

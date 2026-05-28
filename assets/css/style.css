@@ -30,12 +30,19 @@ body{
 }
 #aboutPage{
   display: none;
+  flex-direction: column;
+  & > #contentAbout{
+    display: flex;
+    flex-direction: row;
+  }
 }
 #projectPage{
   display: none;
+  flex-direction: column;
 }
 #contactPage{
   display: none;
+  flex-direction: column;
 }
 
 @font-face {
