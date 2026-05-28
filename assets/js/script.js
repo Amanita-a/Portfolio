@@ -1,12 +1,14 @@
+//affichage lettre par lettre du boot
 document.addEventListener("DOMContentLoaded", async () => {
   const elements = document.querySelectorAll(".typewriter");
 
   for (const el of elements) {
-    await typeWriter(el, 50); // attend la fin avant de passer à la suivante
-    await new Promise(r => setTimeout(r, 450)); // petit délai entre lignes (optionnel)
+    await typeWriter(el, 50);
+    await new Promise(r => setTimeout(r, 450));
   }
 });
 
+//disparition des éléments du boot
 document.addEventListener("DOMContentLoaded", () => {
   const elements = document.querySelectorAll(".typewriter");
 
@@ -17,12 +19,71 @@ document.addEventListener("DOMContentLoaded", () => {
   }, 10000);
 });
 
+//apparition du main menu (10500)
 document.addEventListener("DOMContentLoaded",() => {
   setTimeout(() => {
     scrambleTextName("name", 2000);
-    show("name");
+    show("mainMenu");
+    inputMenu.focus();
 
-},  10500); 
+},  1000); 
 });
 
+// affichage des divs via l'input du menu
+const inputMenu = document.getElementById("inputMainMenu");
+let divAfficher = null;
+const sectionMainMenu = document.getElementById("mainMenu");
+const divCV = document.getElementById("aboutPage");
+const divProject = document.getElementById("projectPage");
+const divHelp = document.getElementById("contactPage");
 
+
+document.addEventListener("click", () => {
+  if (inputMenu.offsetParent !== null) {
+    inputMenu.focus();
+  }
+});
+
+inputMenu.addEventListener("change", () => {
+
+  const commande = inputMenu.value.toLowerCase().trim();
+
+  switch (commande) {
+
+    case "neofetch":
+      divAfficher = 0;
+      afficherDiv(divCV, divAfficher);
+      break;
+
+    case "project":
+      divAfficher = 1;
+      afficherDiv(divProject, divAfficher);
+      break;
+
+    case "help":
+      divAfficher = 2;
+      afficherDiv(divHelp, divAfficher);
+      break;
+
+    default:
+      console.log("Commande inconnue");
+  }
+
+  inputMenu.value = "";
+});
+
+//Commande exit depuis les différentes divs
+const inputSecondaire = document.querySelectorAll(".inputDiv");
+document.querySelectorAll(".inputDiv").forEach(input => {
+  input.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") {
+      const commande = input.value.toLowerCase().trim();
+
+      if (commande === "exit") {
+        afficherDiv(sectionMainMenu, null);
+      }
+
+      input.value = "";
+    }
+  });
+});

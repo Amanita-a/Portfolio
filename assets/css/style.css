@@ -21,12 +21,22 @@ body{
 #mainMenu{
   display: flex;
   visibility: hidden;
+  flex-direction: column;
 
   & > h1{
   font-family: bitCount;
+  text-align: center;
   }
 }
-
+#aboutPage{
+  display: none;
+}
+#projectPage{
+  display: none;
+}
+#contactPage{
+  display: none;
+}
 
 @font-face {
   font-family: bitCount;

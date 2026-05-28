@@ -45,3 +45,20 @@ function typeWriter(element, speed = 60) {
     type();
   });
 }
+
+
+function afficherDiv(nomAffichage, index) {
+  divCV.style.display = "none";
+  divProject.style.display = "none";
+  divHelp.style.display = "none";
+  sectionMainMenu.style.display = "none";
+  setTimeout(() => {
+    nomAffichage.style.display = "flex";
+    if (nomAffichage === sectionMainMenu){
+        inputMenu.focus();
+    }else{
+        inputSecondaire[index].focus();
+    }
+
+},  500);
+}
