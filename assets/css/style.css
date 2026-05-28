@@ -11,12 +11,28 @@
 body{
     background-color: #040404;
     color: #FDF500;
+    overflow: hidden;
 }
 
-#menuTexteAfficher {
-  background: #040404;
-  color: #FDF500;
+.divInputTexte{
+  position: fixed;
+  bottom: 0;
+  padding-bottom: 10px;
+  font-size: 30px;
 }
+.texteReponse{
+  position: fixed;
+  bottom: 0;
+  padding-bottom: 60px;
+  font-size: 20px;
+}
+#menuTexteAfficher{
+  position: fixed;
+  bottom: 0;
+  padding-bottom: 10px;
+  font-size: 30px;
+}
+
 .cursor{
   color: #FDF500;
   animation: blink 1s steps(1) infinite;
@@ -51,6 +67,22 @@ input{
   & > #contentAbout{
     display: flex;
     flex-direction: row;
+    & > pre{
+      font-size: 25px;
+      margin: 5dvh 16dvw;
+    }
+    & > ul{
+      list-style: none;
+      
+      margin-top: 5dvh;
+      & >:nth-child(1){
+        font-size: 30px;
+      }
+      & >:nth-child(2){
+        font-size: 40px;
+        letter-spacing: 7.5px;
+      }
+    }
   }
 }
 #projectPage{

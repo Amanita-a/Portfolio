@@ -67,11 +67,6 @@ function afficherDiv(nomAffichage, index) {
 function modificationTexteReponse(texteAfficher){
     document.querySelectorAll(".texteReponse").forEach(baseText => {
         baseText.textContent = texteAfficher;
-})
+  });
 }
 
-
-function cursor()
-{
-  
-}
