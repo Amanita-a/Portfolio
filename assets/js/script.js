@@ -26,7 +26,7 @@ document.addEventListener("DOMContentLoaded",() => {
     show("mainMenu");
     inputMenu.focus();
 
-},  1000); 
+},  10500); 
 });
 
 window.addEventListener("load", () => {

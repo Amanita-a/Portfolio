@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./assets/css/style.css">
-    <title>Document</title>
+    <title>Terminal</title>
     <script src="./assets/js/function.js" defer></script>
     <script src="./assets/js/script.js" defer></script>
 </head>
@@ -24,23 +24,21 @@
         <p class="typewriter">User = Amanitaa</p>
         <p class="typewriter">ACCESS GRANTED</p>
         <p class="typewriter">Initializing Session</p>
-        <span class="typewriter">.</span>
-        <span class="typewriter">.</span>
     </section>
 
 
 
 
     <section id="mainMenu">
-        <h1 class="scramble" id="name"> AMANITAA</h1>
-        <h2 id="neofetch">- NEOFETCH</h2>
-        <p>Show data about the logged in user</p>
+        <h1 class="scramble fontBitCount" id="name"> AMANITAA</h1>
+        <h2 id="neofetch" class="fontPressStartP2">- NEOFETCH</h2>
+        <p class="descriptionCommande">Show data about the logged in user</p>
 
-        <h2 id="project">- PROJECT</h2>
-        <p>Show a list of all user's projects</p>
+        <h2 id="project" class="fontPressStartP2">- PROJECT</h2>
+        <p class="descriptionCommande">Show a list of all user's projects</p>
 
-        <h2 id="help">- HELP</h2>
-        <p>Enter this command to leave a message for the user</p>
+        <h2 id="help" class="fontPressStartP2">- HELP</h2>
+        <p class="descriptionCommande">Enter this command to leave a message for the user</p>
         <p class="texteReponse">Please enter a command</p>
 
         <div id="menuTexteAfficher"><span class="cursor">█</span></div>
@@ -53,7 +51,7 @@
 
     <div id="aboutPage">
         <div id="contentAbout">
-            <pre>
+            <pre class="fontBitCount">
          .8.
          888
          888l
@@ -77,7 +75,7 @@
 
             </pre>
             <ul>
-                <li>Amanit@a</li>
+                <li class="fontBitCount">Amanit@a</li>
                 <li>--------</li> <!-- faire que ce soit la même taille que le texte du dessus, il souligne un peux-->
                 <li>dev web</li>
                 <li>HTML</li>
@@ -91,6 +89,7 @@
            
         </div>
         <h2>- EXIT</h2>
+        <p>return to main menu</p>
         <p class="texteReponse">Please enter a command</p>
         <div class="divInputTexte"><span class="cursor">█</span></div>
         <input type="text" class="inputDiv">
@@ -103,22 +102,29 @@
             <ol>
                 <li>
                     <img src="./assets/img/pp.jpg" alt="">
-                    <h3>Titre du projet</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto temporibus voluptate illo, tenetur nostrum quo numquam similique laborum explicabo aspernatur dolores! Quidem nisi nemo nam laudantium, amet similique obcaecati recusandae?</p>
+                    <div class="descriptionProjet">
+                        <h3 class="fontBitCount">Titre du projet</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto temporibus voluptate illo, tenetur nostrum quo numquam similique laborum explicabo aspernatur dolores! Quidem nisi nemo nam laudantium, amet similique obcaecati recusandae?</p>
+                    </div>
                 </li>
                 <li>
                     <img src="./assets/img/pp.jpg" alt="">
-                    <h3>Titre du projet</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto temporibus voluptate illo, tenetur nostrum quo numquam similique laborum explicabo aspernatur dolores! Quidem nisi nemo nam laudantium, amet similique obcaecati recusandae?</p>
+                    <div class="descriptionProjet">
+                        <h3 class="fontBitCount">Titre du projet</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto temporibus voluptate illo, tenetur nostrum quo numquam similique laborum explicabo aspernatur dolores! Quidem nisi nemo nam laudantium, amet similique obcaecati recusandae?</p>
+                    </div>
                 </li>
                 <li>
                     <img src="./assets/img/pp.jpg" alt="">
-                    <h3>Titre du projet</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto temporibus voluptate illo, tenetur nostrum quo numquam similique laborum explicabo aspernatur dolores! Quidem nisi nemo nam laudantium, amet similique obcaecati recusandae?</p>
+                    <div class="descriptionProjet">
+                        <h3 class="fontBitCount">Titre du projet</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto temporibus voluptate illo, tenetur nostrum quo numquam similique laborum explicabo aspernatur dolores! Quidem nisi nemo nam laudantium, amet similique obcaecati recusandae?</p>
+                    </div>
                 </li>
             </ol>
         </div>
         <h2>- EXIT</h2>
+        <p>return to main menu</p>
         <p class="texteReponse">Please enter a command</p>
         <div class="divInputTexte"><span class="cursor">█</span></div>
         <input type="text" class="inputDiv">
@@ -128,12 +134,48 @@
 
 
     <div id="contactPage">
-        <p>If you want to contact me you can leave me a message on this address : address.mail@mail.com</p>
-        <h2>- MAIL</h2>
-        <h2>- EXIT</h2>
-        <p class="texteReponse">Please enter a command</p>
-        <div class="divInputTexte"><span class="cursor">█</span></div>
-        <input type="text" class="inputDiv" alt="ok">
+        <div id="contentContact">
+            <p>If you want to contact me you can leave me a message on this address : address.mail@mail.com</p>
+            <pre class="fontBitCount">
+                @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@               
+              @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@              
+              @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@              
+              @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@              
+              @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@              
+                 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@                
+              @    @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@                   
+              @@@     @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@    @@@              
+              @@@@@@    @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@     @@@@@              
+              @@@@@@@@     @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@    @@@@@@@@              
+              @@@@@@@@@@@    @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@     @@@@@@@@@@              
+              @@@@@@@@@@@@@     @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@    @@@@@@@@@@@@@              
+              @@@@@@@@@@@@@@@@    @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@     @@@@@@@@@@@@@@@              
+              @@@@@@@@@@@@@@@@@@     @@@@@@@@@@@@@@@@@@@@@@@@@@@    @@@@@@@@@@@@@@@@@@              
+              @@@@@@@@@@@@@@@@@@@@@    @@@@@@@@@@@@@@@@@@@@@@     @@@@@@@@@@@@@@@@@@@@              
+              @@@@@@@@@@@@@@@@@@@@@@@@    @@@@@@@@@@@@@@@@@    @@@@@@@@@@@@@@@@@@@@@@@              
+              @@@@@@@@@@@@@@@@@@@@@@@@@@    @@@@@@@@@@@@    @@@@@@@@@@@@@@@@@@@@@@@@@@              
+              @@@@@@@@@@@@@@@@@@@@@@@@@@@@@    @@@@@@     @@@@@@@@@@@@@@@@@@@@@@@@@@@@              
+              @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@     @    @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@              
+              @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@     @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@              
+              @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@              
+              @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@              
+              @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@              
+              @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@              
+              @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@              
+              @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@              
+              @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@              
+              @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@              
+              @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@              
+              @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@              
+                @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@          
+            </pre>
+        </div>
+            <h2>- EXIT</h2>
+            <p>return to main menu</p>
+            <p class="texteReponse">Please enter a command</p>
+            <div class="divInputTexte"><span class="cursor">█</span></div>
+            <input type="text" class="inputDiv" alt="ok">
+        
     </div>
 </body>
 </html>

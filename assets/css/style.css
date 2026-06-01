@@ -8,12 +8,22 @@
     padding: 0;
 }
 
+.fontBitCount{
+  font-family: bitCount;
+}
+.fontPressStart2P{
+  font-family: pressStart2P;
+}
+
 body{
     background-color: #040404;
     color: #FDF500;
     overflow: hidden;
+    font-family: geo;
 }
-
+#intro{
+  font-size: 30px;
+}
 .divInputTexte{
   position: fixed;
   bottom: 0;
@@ -57,29 +67,50 @@ input{
   flex-direction: column;
 
   & > h1{
-  font-family: bitCount;
   text-align: center;
+  margin-top: 2%;
+  margin-bottom: 2%;
+  font-size: 55px;
+  font-weight: 420;
+  }
+  & > h2{
+    font-size: 43px;
+  }
+  & > .descriptionCommande{
+    font-size: 25px;
+    margin-bottom: 5%;
   }
 }
 #aboutPage{
   display: none;
   flex-direction: column;
+  & > p{
+    font-size: 25px;
+  }
+  & > h2{
+    font-size: 35px;
+  }
   & > #contentAbout{
     display: flex;
     flex-direction: row;
+    height: 82dvh;
     & > pre{
       font-size: 25px;
       margin: 5dvh 16dvw;
+      font-weight: 600;
     }
     & > ul{
       list-style: none;
       
       margin-top: 5dvh;
+      & > li{
+        font-size: 25px;
+      }
       & >:nth-child(1){
-        font-size: 30px;
+        font-size: 35px;
       }
       & >:nth-child(2){
-        font-size: 40px;
+        font-size: 45px;
         letter-spacing: 7.5px;
       }
     }
@@ -88,14 +119,75 @@ input{
 #projectPage{
   display: none;
   flex-direction: column;
+   & > p{
+    font-size: 25px;
+  }
+  & > h2{
+    font-size: 35px;
+  }
+  & > #projectList{
+    overflow-y: scroll;
+    height: 82dvh;
+    & > ol{
+      & > li{
+        display: flex;
+        margin: 3%;
+        & > img{
+          width: 30dvw;
+        }
+        & > .descriptionProjet{
+          margin-left: 30px;
+          & > h3{
+            font-size: 30px;
+            margin-bottom: 10px;
+          }
+          & > p{
+            font-size: 20px;
+          }
+        }
+      }
+    }
+  }
 }
 #contactPage{
   display: none;
   flex-direction: column;
+   & > p{
+    font-size: 25px;
+  }
+  & > h2{
+    font-size: 35px;
+  }
+  & > #contentContact{
+    display: flex;
+    flex-direction: column;
+    height: 82dvh;
+    align-items: center;
+    & > pre{
+    font-size: 10px;
+    font-weight: 600;
+    margin-top: 6%;
+    }
+    & > p {
+      font-size: 30px;
+      margin: 3% 0 0 0;
+    }
+  }
+  
 }
 
+.texteReponse{
+  font-size: 30px;
+}
 @font-face {
-  font-family: bitCount;
-  src: url(../font/BitcountGridSingle-VariableFont_CRSV\,ELSH\,ELXP\,slnt\,wght.ttf);
-};
-
+  font-family: 'bitCount';
+  src: url('../font/bitcount/BitcountGridSingle-VariableFont_CRSV\,ELSH\,ELXP\,slnt\,wght.ttf');
+}
+@font-face {
+  font-family: 'pressStart2P';
+  src: url('../font/pressStart2P/PressStart2P-Regular.ttf');
+}
+@font-face {
+  font-family: 'geo';
+  src: url('../font/geo/Geo-Regular.ttf');
+}
